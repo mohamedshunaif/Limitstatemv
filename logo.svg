@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 90" width="100%" height="100%">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@700&amp;display=swap');
+      .logo-text {
+        font-family: 'Outfit', sans-serif;
+        font-weight: 700;
+        font-size: 28px;
+        letter-spacing: 0.15em;
+      }
+      .logo-navy {
+        fill: #1B2A4A;
+      }
+      .logo-orange {
+        fill: #F26430;
+      }
+      .logo-navy-fill {
+        fill: #1B2A4A;
+      }
+      .arch-orange {
+        stroke: #F26430;
+        stroke-width: 4.8;
+        stroke-linecap: round;
+        fill: none;
+      }
+      .arch-mask {
+        stroke: #FFFFFF; /* Matches light background */
+        stroke-width: 8.5;
+        stroke-linecap: round;
+        fill: none;
+      }
+    </style>
+  </defs>
+  
+  <!-- "LI" text -->
+  <text x="76" y="38" class="logo-text logo-navy logo-navy-fill" text-anchor="end">LI</text>
+  
+  <!-- "M" custom structural arches with overlap gap -->
+  <g id="logo-arches-group">
+    <!-- Right Arch (Orange) -->
+    <path d="M 91,38 C 91,20 96,10 102.5,10 C 109,10 114,20 114,38" class="arch-orange" />
+    
+    <!-- Helper Mask Arch (renders background color to create the gap) -->
+    <path d="M 82,38 C 82,20 87,10 93.5,10 C 100,10 105,20 105,38" class="arch-mask" />
+    
+    <!-- Left Arch (Orange, rendered on top) -->
+    <path d="M 82,38 C 82,20 87,10 93.5,10 C 100,10 105,20 105,38" class="arch-orange" />
+  </g>
+  
+  <!-- "IT" text -->
+  <text x="120" y="38" class="logo-text logo-navy logo-navy-fill" text-anchor="start">IT</text>
+  
+  <!-- "STATE" text -->
+  <text x="98" y="76" class="logo-text logo-navy logo-navy-fill" text-anchor="middle" letter-spacing="0.15em">STATE</text>
+</svg>
